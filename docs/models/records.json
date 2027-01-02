@@ -5106,5 +5106,275 @@
     "train": "MHI2_ER_AUG11_S0034",
     "summary": "A stock European 2015 A6 C7.5 facelift on Harman MHI2 S0034, reported while checking M.I.B. compatibility before updating.",
     "source": "https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/issues/981"
+  },
+  {
+    "id": "rs3-4580-us-apps",
+    "kind": "owner",
+    "models": [
+      "RS3"
+    ],
+    "variant": "8Y.5",
+    "region": "US",
+    "version": "4580",
+    "mmiBuild": "3D.28-252600",
+    "hudFitted": true,
+    "navigation": [
+      {
+        "app": "Google Maps",
+        "hudGuidance": true,
+        "source": "https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15232754"
+      },
+      {
+        "app": "Apple Maps",
+        "hudGuidance": true,
+        "source": "https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15232754"
+      },
+      {
+        "app": "Waze",
+        "hudGuidance": false,
+        "source": "https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15232754"
+      }
+    ],
+    "summary": "On a US-market RS3 running software 4580 (MMI build 3D.28-252600), the driver reported that Google Maps and Apple Maps navigation prompts appeared in the head-up display, while Waze did not.",
+    "source": "https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15234065"
+  },
+  {
+    "id": "a3-4853-google-maps",
+    "kind": "owner",
+    "models": [
+      "A3"
+    ],
+    "variant": "8Y",
+    "years": [
+      2024
+    ],
+    "version": "4853",
+    "navigation": [
+      {
+        "app": "Google Maps",
+        "clusterArrows": true
+      }
+    ],
+    "summary": "After a dealer update from 4143 to 4853 on a late-2024 A3 8Y, Google Maps turn arrows began appearing in the Virtual Cockpit. The post does not state whether CarPlay or Android Auto was used.",
+    "source": "https://www.motor-talk.de/forum/aktuellste-mmi-version-t7409425.html?page=26#post75874547"
+  },
+  {
+    "id": "a3-4853-intermittent",
+    "kind": "owner",
+    "models": [
+      "A3"
+    ],
+    "variant": "8Y",
+    "version": "4853",
+    "navigation": [
+      {
+        "app": "Google Maps",
+        "clusterArrows": true
+      }
+    ],
+    "summary": "After updating an A3 8Y to 4853, the driver saw Google Maps turn arrows in the Virtual Cockpit, though noted they appeared intermittently. The phone system and model year were not stated.",
+    "source": "https://www.motor-talk.de/forum/aktuellste-mmi-version-t7409425.html?page=25#post75156322"
+  },
+  {
+    "id": "a5-b10-031100c",
+    "kind": "version",
+    "models": [
+      "A5"
+    ],
+    "variant": "B10",
+    "release": "03.11.00/C",
+    "summary": "An A5 B10 owner reported receiving software release 03.11.00/C at the dealer and noted that the update reset the head-up display navigation setting to off until re-enabled.",
+    "source": "https://www.motor-talk.de/forum/update-mmi-auf-03-11-00-c-t8628332.html?page=2#post75254336"
+  },
+  {
+    "id": "sq5-gu-031100c",
+    "kind": "version",
+    "models": [
+      "SQ5"
+    ],
+    "variant": "GU",
+    "release": "03.11.00/C",
+    "summary": "An SQ5 owner reported running the 03.11.00/C dealer update with prior driver-assistance warnings resolved.",
+    "source": "https://www.motor-talk.de/forum/update-mmi-auf-03-11-00-c-t8628332.html#post75223471"
+  },
+  {
+    "id": "s3-8y-us-p4318",
+    "kind": "version",
+    "models": [
+      "S3"
+    ],
+    "variant": "8Y",
+    "years": [
+      2025
+    ],
+    "region": "North America",
+    "train": "MHI3_US_AU_P4318",
+    "summary": "Owner reported a North American S3 built in October 2024 delivered from the factory with MHI3_US_AU_P4318.",
+    "source": "https://www.audi-sport.net/xf/threads/446760/#post-3855395"
+  },
+  {
+    "id": "s3-8y-4853",
+    "kind": "version",
+    "models": [
+      "S3"
+    ],
+    "variant": "8Y",
+    "years": [
+      2025
+    ],
+    "version": "4853",
+    "summary": "Owner reported receiving MIB3 software 4853 on a model year 2025 S3 during a dealer visit.",
+    "source": "https://www.motor-talk.de/forum/aktuellste-mmi-version-t7409425.html?page=24#post74063902"
+  },
+  {
+    "id": "a4-b9-er-p3620",
+    "kind": "version",
+    "models": [
+      "A4"
+    ],
+    "variant": "B9",
+    "years": [
+      2021
+    ],
+    "region": "Europe",
+    "train": "MHI3_ER_AU_P3620",
+    "summary": "Owner reported MHI3_ER_AU_P3620 on a model year 2021 A4 B9.",
+    "source": "https://www.motor-talk.de/forum/fl-mmi-softwarestand-t6932577.html?page=15#post75843890"
+  },
+  {
+    "id": "a5-f5-4398",
+    "kind": "version",
+    "models": [
+      "A5"
+    ],
+    "variant": "F5 Cabriolet",
+    "years": [
+      2021
+    ],
+    "version": "4398",
+    "summary": "Owner reported a dealer update from 3385 to 4398 on a 2021 Audi A5 Cabriolet.",
+    "source": "https://www.motor-talk.de/forum/mib3-mmi-bugs-t8346041.html?page=1#post72932445"
+  },
+  {
+    "id": "q2l-cn-p1215",
+    "kind": "version",
+    "models": [
+      "Q2L"
+    ],
+    "variant": "e-tron",
+    "years": [
+      2021
+    ],
+    "region": "China",
+    "train": "MHI2_CN_AU276_P1215",
+    "muVersion": "1215",
+    "cluster": "Virtual Cockpit",
+    "summary": "Owner submitted a new-train request for a 2021 China-market Audi Q2L e-tron running MHI2_CN_AU276_P1215 (MU 1215) with Virtual Cockpit.",
+    "source": "https://github.com/congobg/Audi_WiFi_SmartPhone_AltScreen/issues/74"
+  },
+  {
+    "id": "a1-gb-p2711-sline",
+    "kind": "version",
+    "models": [
+      "A1"
+    ],
+    "variant": "GB Sportback",
+    "years": [
+      2019
+    ],
+    "region": "Europe",
+    "train": "MH2p_ER_AU_P2711",
+    "cluster": "Virtual Cockpit",
+    "summary": "Owner reported MH2p_ER_AU_P2711 on a 2019 Audi A1 Sportback GB S line with Virtual Cockpit and factory navigation not activated.",
+    "source": "https://github.com/fifthBro/mh2p-cluster/issues/65"
+  },
+  {
+    "id": "a1-gb-3801",
+    "kind": "version",
+    "models": [
+      "A1"
+    ],
+    "variant": "GB",
+    "years": [
+      2024
+    ],
+    "version": "3801",
+    "summary": "Owner reported MIB3 software 3801 on a model year 2024 Audi A1 GB.",
+    "source": "https://www.motor-talk.de/forum/mib3-mmi-bugs-t8346041.html#post72640931"
+  },
+  {
+    "id": "tt-rs-8s-nar-p5180",
+    "kind": "version",
+    "models": [
+      "TT RS"
+    ],
+    "variant": "8S",
+    "years": [
+      2019
+    ],
+    "region": "North America",
+    "version": "P5180",
+    "cluster": "Virtual Cockpit",
+    "summary": "Installer log on a North American 2019 Audi TT RS 8S confirmed stock HMI image P5180 (MU 1462).",
+    "source": "https://github.com/Tristar10/audi-tt-8s-altscreen/issues/5#issuecomment-7764016020"
+  },
+  {
+    "id": "q4-45-ch-4373",
+    "kind": "version",
+    "models": [
+      "Q4 e-tron"
+    ],
+    "variant": "45 quattro",
+    "years": [
+      2025
+    ],
+    "region": "Switzerland",
+    "version": "4373",
+    "summary": "Owner in Switzerland reported a dealer update from 4325 to 4373 on an early-2025 Q4 e-tron 45 quattro.",
+    "source": "https://www.motor-talk.de/forum/aktuelle-q4-software-t7390991.html?page=23#post73617071"
+  },
+  {
+    "id": "a5-b9-er-mhs2-p2035",
+    "kind": "version",
+    "models": [
+      "A5"
+    ],
+    "variant": "B9",
+    "years": [
+      2018
+    ],
+    "region": "Europe",
+    "train": "MHS2_ER_AU_P2035",
+    "muVersion": "0235",
+    "summary": "Owner reported a European Delphi MHS2 unit running MHS2_ER_AU_P2035 (MU 0235) on a 2018 Audi A5 B9.",
+    "source": "https://github.com/tehfalcon-vw/mhs2-nar-carplay-maps/issues/1#issuecomment-7645136438"
+  },
+  {
+    "id": "a4-b9-er-mhs2-p2035",
+    "kind": "version",
+    "models": [
+      "A4"
+    ],
+    "variant": "B9",
+    "region": "Europe",
+    "train": "MHS2_ER_AU_P2035",
+    "muVersion": "0235",
+    "summary": "Owner reported a Delphi MHS2 unit running MHS2_ER_AU_P2035 (MU 0235) on an Audi A4 B9.",
+    "source": "https://github.com/congobg/Audi_WiFi_SmartPhone_AltScreen/issues/70"
+  },
+  {
+    "id": "a3-8v-er-mhs2-p0448",
+    "kind": "version",
+    "models": [
+      "A3"
+    ],
+    "variant": "8V",
+    "years": [
+      2016
+    ],
+    "region": "Europe",
+    "train": "MHS2_ER_AU_P0448",
+    "summary": "Owner reported a European Delphi MHS2 unit running MHS2_ER_AU_P0448 on a 2016 Audi A3.",
+    "source": "https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/issues/43"
   }
 ]

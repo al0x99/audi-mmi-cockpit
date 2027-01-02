@@ -2,7 +2,7 @@ blank_issues_enabled: true
 contact_links:
   - name: Search Audi MMI versions first
     url: https://al0x99.github.io/audi-mmi-cockpit/models/
-    about: Look up existing software trains, MU numbers, J285 versions and Audi bulletins across 289 sourced records.
+    about: Look up existing software trains, MU numbers, J285 versions and Audi bulletins across 306 sourced records.
   - name: Compare CarPlay and Android Auto cluster reports
     url: https://al0x99.github.io/audi-mmi-cockpit/navigation/
     about: Check whether drivers already reported turn arrows, Audi maps, phone maps or HUD guidance for your MMI version.

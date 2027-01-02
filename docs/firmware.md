@@ -19,9 +19,9 @@ This comparison covers two European MHI3 packages. It cannot tell you which soft
 
 ## Reading the model index
 
-The [model index](https://al0x99.github.io/audi-mmi-cockpit/models/) contains **289 records across 47 model names**. A record can cover several models. The selector also offers nine more specific model codes and **All models**.
+The [model index](https://al0x99.github.io/audi-mmi-cockpit/models/) contains **306 records across 47 model names**. A record can cover several models. The selector also offers nine more specific model codes and **All models**.
 
-Selecting a year hides the 60 records with no model year. To see the three [Q3 FJ readings in myAudi](#why-do-q3-drivers-see-0203-and-0213), choose [Q3 FJ](https://al0x99.github.io/audi-mmi-cockpit/models/#model=Q3+FJ) and **All years**. For the two [package inspections](https://al0x99.github.io/audi-mmi-cockpit/models/#evidence=package), leave both **All models** and **All years** selected.
+Selecting a year hides the 65 records with no model year. To see the three [Q3 FJ readings in myAudi](#why-do-q3-drivers-see-0203-and-0213), choose [Q3 FJ](https://al0x99.github.io/audi-mmi-cockpit/models/#model=Q3+FJ) and **All years**. For the two [package inspections](https://al0x99.github.io/audi-mmi-cockpit/models/#evidence=package), leave both **All models** and **All years** selected.
 
 For A3, Q3, RS3 and S5, the model selector also lists the codes that drivers used. [A3 8Y](https://al0x99.github.io/audi-mmi-cockpit/models/#model=A3+8Y) includes “8Y facelift”. [RS3 8Y](https://al0x99.github.io/audi-mmi-cockpit/models/#model=RS3+8Y) and [RS3 8Y.5](https://al0x99.github.io/audi-mmi-cockpit/models/#model=RS3+8Y.5) stay separate. I use the label as reported and leave records without a code under the broader model.
 
@@ -171,13 +171,13 @@ A [driver on 4398](https://www.reddit.com/r/Audi/comments/1sq5ftz/comment/oh9uir
 
 A driver in [Australia](https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15231908) reported a [change from 4318 to 4853](https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15233924). The driver then [compared three apps](https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15234252) on a 2025 RS3 8Y.5 with Android Auto 17.2.662634. Google Maps, Waze and TomTom GO all showed arrows and distance in both the cluster and the head-up display. Lane guidance appeared with Google Maps. None of the three showed street names in the head-up display.
 
-The [two RS3 reports on 4580](https://al0x99.github.io/audi-mmi-cockpit/models/#model=RS3&evidence=owner&version=4580) cover different setups. A [UK driver](https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15250141) saw Waze 5.29.0.0 arrows in the right dial and head-up display over CarPlay. The driver said the MMI, iOS and Waze versions had stayed the same. A [US driver](https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15250209) reported Apple Maps directions in the head-up display and gave no cluster result. I left the cluster field blank for that car.
+The [three RS3 reports on 4580](https://al0x99.github.io/audi-mmi-cockpit/models/#model=RS3&evidence=owner&version=4580) cover different setups. A [UK driver](https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15250141) saw Waze 5.29.0.0 arrows in the right dial and head-up display over CarPlay. The driver said the MMI, iOS and Waze versions had stayed the same. A [US driver](https://www.audizine.com/threads/google-navigation-in-hud.1011073/#post-15250209) reported Apple Maps directions in the head-up display and gave no cluster result, while a [second US driver on build 3D.28-252600](https://al0x99.github.io/audi-mmi-cockpit/models/#rs3-4580-us-apps) saw Google Maps and Apple Maps in the HUD but not Waze. I left the cluster field blank for those two cars.
 
 ### What a Q4 driver saw on 4373
 
 A Q4 e-tron driver [reported 4373 at delivery](https://www.motor-talk.de/forum/aktuelle-q4-software-t7390991.html?page=21#post73591699). Five days later, the same driver [described a Google Maps route over CarPlay](https://www.motor-talk.de/forum/aktuelle-q4-software-t7390991.html?page=24#post73630357). The cluster showed turn instructions and an arrival time. The head-up display showed neither. The report leaves the map source and full software train open.
 
-[Compare the two Q4 entries for 4373](https://al0x99.github.io/audi-mmi-cockpit/models/#compare-4373). The other driver has a China-market unit running `MHI3_AS_AUASUV_P3873` and asked about P4373. The four digits alone cannot tell us whether the cars share the same software or support a second phone map.
+[Compare the Q4 entries for 4373](https://al0x99.github.io/audi-mmi-cockpit/models/#compare-4373). Alongside a Swiss 2025 Q4 e-tron 45 update reading, another driver has a China-market unit running `MHI3_AS_AUASUV_P3873` and asked about P4373. The four digits alone cannot tell us whether the cars share the same software or support a second phone map.
 
 ## Releases, campaigns and bulletins
 
@@ -306,7 +306,7 @@ The [2019 TT Coupé](https://github.com/wrngwrld/mmi-car-customizer/issues/8) sh
 | A [2015 TTS](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/issues/53) with `MHI2_ER_AUG24_S1068` and MU `0364` | [S1068 / MU 0364](https://al0x99.github.io/audi-mmi-cockpit/models/#compare-S1068/MU0364) keeps the S and the leading zero. |
 | A [TT RS in Taiwan](https://github.com/Tristar10/audi-tt-8s-altscreen/issues/2) with `MHI2_TW_AU43x_P1601` and MU `1601` | [P1601 / MU 1601](https://al0x99.github.io/audi-mmi-cockpit/models/#compare-P1601/MU1601) records both fields. The US version mentioned in the question was a comparison. |
 
-One other TT owner gave P5098 and MU 1339 [in one report](https://github.com/Tristar10/audi-tt-8s-altscreen/issues/1) and [again in another](https://github.com/mib2h/mib2h-cluster-map/issues/99). The dates disagree, so I counted the car once and left its year blank. All nine TT, TT RS and TTS version records describe installed versions only. I have no factory navigation test for these cars.
+One other TT owner gave P5098 and MU 1339 [in one report](https://github.com/Tristar10/audi-tt-8s-altscreen/issues/1) and [again in another](https://github.com/mib2h/mib2h-cluster-map/issues/99). The dates disagree, so I counted the car once and left its year blank. All ten TT, TT RS and TTS version records describe installed versions only. I have no factory navigation test for these cars.
 
 The [2019 TT owner’s emulator report](https://github.com/wrngwrld/mmi-car-customizer/issues/8#issuecomment-8275477152) separates startup from display behaviour. The latest run showed the car and passed 19 of 19 menu transitions in that session. Some earlier sessions ended in a QNX shutdown even with the original graphics. The setup changed between runs, so the cold-start success rate is unknown. I keep this separate from [my A3 cold starts](results.md#ten-cold-starts-with-the-centre-screen).
 
@@ -457,7 +457,7 @@ The [two e-tron S posts](https://al0x99.github.io/audi-mmi-cockpit/models/#compa
 
 ### Reading a phone report
 
-The [navigation table](https://al0x99.github.io/audi-mmi-cockpit/navigation/#reports) has **53 rows**. It counts 48 owner reports, four open questions and one A3 bench result. Of the 48 owner reports, 47 describe 68 setups across 22 model names. The remaining [RS3 report on 4430](https://al0x99.github.io/audi-mmi-cockpit/navigation/#q=RS3+4430) has a written observation only. A driver trying three apps can contribute three setups in one row.
+The [navigation table](https://al0x99.github.io/audi-mmi-cockpit/navigation/#reports) has **56 rows**. It counts 51 owner reports, four open questions and one A3 bench result. Of the 51 owner reports, 50 describe 73 setups across 22 model names. The remaining [RS3 report on 4430](https://al0x99.github.io/audi-mmi-cockpit/navigation/#q=RS3+4430) has a written observation only. A driver trying three apps can contribute three setups in one row.
 
 Each setup in `navigation` describes one combination of phone, app and observed displays. I leave a field out when the driver did not specify it.
 
